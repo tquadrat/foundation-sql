@@ -56,12 +56,12 @@ import org.tquadrat.foundation.sql.internal.ResultSetSpliterator;
  *  <p>{@summary Several utilities for the work with databases that will be
  *  accessed through plain JDBC.}</p>
  *
- *  @version $Id: DatabaseUtils.java 1258 2026-06-04 18:33:06Z tquadrat $
+ *  @version $Id: DatabaseUtils.java 1303 2026-11-24 01:38:28Z tquadrat $
  *  @author Thomas Thrien - thomas.thrien@tquadrat.org
  *  @UMLGraph.link
  *  @since 0.1.0
  */
-@ClassVersion( sourceVersion = "$Id: DatabaseUtils.java 1258 2026-06-04 18:33:06Z tquadrat $" )
+@ClassVersion( sourceVersion = "$Id: DatabaseUtils.java 1303 2026-11-24 01:38:28Z tquadrat $" )
 @UtilityClass
 @API( status = STABLE, since = "0.1.0" )
 public final class DatabaseUtils
@@ -78,12 +78,12 @@ public final class DatabaseUtils
      *  @param  error   The exception that was thrown to indicate the failure.
      *
      *  @extauthor Thomas Thrien - thomas.thrien@tquadrat.org
-     *  @version $Id: DatabaseUtils.java 1258 2026-06-04 18:33:06Z tquadrat $
+     *  @version $Id: DatabaseUtils.java 1303 2026-11-24 01:38:28Z tquadrat $
      *  @since 0.0.1
      *
      *  @UMLGraph.link
      */
-    @ClassVersion( sourceVersion = "$Id: DatabaseUtils.java 1258 2026-06-04 18:33:06Z tquadrat $" )
+    @ClassVersion( sourceVersion = "$Id: DatabaseUtils.java 1303 2026-11-24 01:38:28Z tquadrat $" )
     @API( status = STABLE, since = "0.0.1" )
     @SuppressWarnings( "doclint:missing" )
     /*
