@@ -23,4 +23,4 @@ This library provides some utilities for the work with RDBMS through JDBC.
     }  //  dependencies
     ```
 ---  
-Last updated: 2026-12-31T17:29:49.469512589+01:00[Europe/Berlin]
+Last updated: 2027-01-01T11:56:45.671935798+01:00[Europe/Berlin]
